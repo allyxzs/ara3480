@@ -1,0 +1,33 @@
+{
+ "n": 3480,
+ "name": "Shade Garden Bed Planner",
+ "function": "plans how many shade beds fit a bed from length, width, spacing and a reserve margin",
+ "palette": "#818cf8",
+ "layout": "rail",
+ "port": 34800,
+ "defaults": [
+  4.0,
+  1.2,
+  35.0,
+  10.0
+ ],
+ "result": [
+  39.18,
+  4.8,
+  35.27,
+  35.0
+ ],
+ "inputs": [
+  "Bed length (m)",
+  "Bed width (m)",
+  "Spacing (cm)",
+  "Reserve margin (%)"
+ ],
+ "outputs": [
+  "Plants that fit",
+  "Bed area (m2)",
+  "Plants after reserve",
+  "Effective spacing (cm)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 18 #818cf888 34 100 58 102 84 L18 84 #818cf820 58 32 34 60 18Z\" fill=\"#818cf8\" opacity=\".85\"/><path d=\"M60 84 V106\" stroke=\"#818cf8\" stroke-width=\"7\"/></svg>"
+}
